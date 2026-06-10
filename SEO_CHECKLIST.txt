@@ -1,0 +1,12 @@
+YMAR INFOTECH SEO DEPLOYMENT CHECKLIST
+
+[ ] Extract ZIP
+[ ] Upload full folder to Vercel
+[ ] Check homepage: https://ymarinfotech.vercel.app/
+[ ] Check robots: https://ymarinfotech.vercel.app/robots.txt
+[ ] Check sitemap: https://ymarinfotech.vercel.app/sitemap.xml
+[ ] Add site in Google Search Console
+[ ] Submit sitemap.xml
+[ ] Request indexing for homepage
+[ ] Add website link in Google Business Profile / LinkedIn / GitHub / Instagram / Facebook / Justdial / IndiaMART if available
+[ ] When shifting to .com, use 301 redirect and Google Change of Address

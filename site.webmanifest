@@ -1,0 +1,22 @@
+{
+  "name": "YMAR Infotech",
+  "short_name": "YMAR",
+  "description": "YMAR Infotech - IT company in Lucknow for website development, CRM, ERP and automation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fffd",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

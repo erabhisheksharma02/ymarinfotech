@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YMAR Infotech | IT Company in Lucknow for Website, CRM, ERP & Automation</title>
+  <meta name="description" content="YMAR Infotech is an MSME registered IT startup in Lucknow, India offering website development, custom software, CRM, ERP, payment gateway integration, WhatsApp automation, SMS automation and AI business tools.">
+  <meta name="theme-color" content="#0f766e" />
+
+  <!-- SEO: canonical, indexing, social preview and local business metadata -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="author" content="YMAR Infotech">
+  <meta name="keywords" content="YMAR Infotech, IT company in Lucknow, software company Lucknow, website development Lucknow, CRM ERP software Lucknow, custom software development, payment gateway integration, WhatsApp automation, AI automation tools, startup IT company India">
+  <meta name="format-detection" content="telephone=yes">
+  <meta name="geo.region" content="IN-UP">
+  <meta name="geo.placename" content="Lucknow, Uttar Pradesh, India">
+  <link rel="canonical" href="https://ymarinfotech.vercel.app/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YMAR Infotech">
+  <meta property="og:title" content="YMAR Infotech | IT Company in Lucknow">
+  <meta property="og:description" content="Website development, custom software, CRM, ERP, payment gateway integration, WhatsApp automation and AI automation solutions for businesses in Lucknow and across India.">
+  <meta property="og:url" content="https://ymarinfotech.vercel.app/">
+  <meta property="og:image" content="https://ymarinfotech.vercel.app/assets/ymar-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="YMAR Infotech IT services in Lucknow">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="YMAR Infotech | IT Company in Lucknow">
+  <meta name="twitter:description" content="Custom websites, software, CRM, ERP, payment gateway, WhatsApp automation and AI tools for growing businesses.">
+  <meta name="twitter:image" content="https://ymarinfotech.vercel.app/assets/ymar-og.png">
+  <!-- Add your Google Search Console verification meta tag below after creating the property. -->
+  <!-- <meta name="google-site-verification" content="PASTE_YOUR_SEARCH_CONSOLE_CODE_HERE"> -->
+
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            body: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          },
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              300: '#6ee7b7',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b'
+            },
+            navy: {
+              900: '#071827',
+              800: '#0b2438',
+              700: '#102f46'
+            }
+          },
+          boxShadow: {
+            soft: '0 20px 60px rgba(15, 118, 110, 0.12)',
+            card: '0 16px 40px rgba(7, 24, 39, 0.08)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { -webkit-tap-highlight-color: transparent; }
+    body { font-family: Inter, sans-serif; }
+    .gradient-bg {
+      background:
+        radial-gradient(circle at 15% 15%, rgba(16, 185, 129, 0.22), transparent 28%),
+        radial-gradient(circle at 85% 10%, rgba(14, 165, 233, 0.20), transparent 30%),
+        linear-gradient(135deg, #f8fffd 0%, #ecfeff 48%, #f8fafc 100%);
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity .75s ease, transform .75s ease;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .float-animation { animation: float 5s ease-in-out infinite; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-14px); }
+    }
+    .pulse-ring::before {
+      content: '';
+      position: absolute;
+      inset: -8px;
+      border-radius: 999px;
+      border: 2px solid rgba(5, 150, 105, .32);
+      animation: pulse-ring 1.8s infinite;
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(.9); opacity: 1; }
+      100% { transform: scale(1.3); opacity: 0; }
+    }
+    .mobile-menu {
+      transform: translateX(105%);
+      transition: transform .35s ease;
+    }
+    .mobile-menu.open { transform: translateX(0); }
+    .service-card:hover .service-icon { transform: translateY(-4px) rotate(-3deg); }
+    .service-icon { transition: transform .25s ease; }
+
+    .hero-card-shine {
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-card-shine::after {
+      content: '';
+      position: absolute;
+      top: -120%;
+      left: -40%;
+      width: 70%;
+      height: 260%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.18), transparent);
+      transform: rotate(18deg);
+      animation: shine 5.5s ease-in-out infinite;
+    }
+    @keyframes shine {
+      0%, 55% { transform: translateX(-160%) rotate(18deg); }
+      100% { transform: translateX(320%) rotate(18deg); }
+    }
+    .grid-glow {
+      background-image:
+        linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .orbit-dot {
+      animation: orbit 7s linear infinite;
+      transform-origin: 135px 135px;
+    }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    .hover-lift { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+    .hover-lift:hover { transform: translateY(-6px); box-shadow: 0 22px 55px rgba(7, 24, 39, 0.12); border-color: rgba(16,185,129,.35); }
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness",
+        "ProfessionalService"
+      ],
+      "@id": "https://ymarinfotech.vercel.app/#organization",
+      "name": "YMAR Infotech",
+      "url": "https://ymarinfotech.vercel.app/",
+      "logo": "https://ymarinfotech.vercel.app/assets/favicon.svg",
+      "image": "https://ymarinfotech.vercel.app/assets/ymar-og.png",
+      "description": "YMAR Infotech is an MSME registered startup IT company in Lucknow, India providing website development, custom software, CRM, ERP, automation, payment gateway integration, WhatsApp/SMS automation and AI business tools.",
+      "telephone": "+918299455344",
+      "email": "erabhisheksharma02@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lucknow",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        "Lucknow",
+        "Uttar Pradesh",
+        "India"
+      ],
+      "priceRange": "Contact for quote",
+      "founder": {
+        "@type": "Person",
+        "name": "Abhishek Sharma"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+918299455344",
+        "contactType": "customer support",
+        "areaServed": "IN",
+        "availableLanguage": [
+          "English",
+          "Hindi"
+        ]
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Website Development"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Custom Software Development"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "CRM and ERP Software Development"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Payment Gateway Integration"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "WhatsApp and SMS Automation"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI Automation Solutions"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ymarinfotech.vercel.app/#website",
+      "url": "https://ymarinfotech.vercel.app/",
+      "name": "YMAR Infotech",
+      "publisher": {
+        "@id": "https://ymarinfotech.vercel.app/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ymarinfotech.vercel.app/#webpage",
+      "url": "https://ymarinfotech.vercel.app/",
+      "name": "YMAR Infotech | IT Company in Lucknow",
+      "isPartOf": {
+        "@id": "https://ymarinfotech.vercel.app/#website"
+      },
+      "about": {
+        "@id": "https://ymarinfotech.vercel.app/#organization"
+      },
+      "description": "YMAR Infotech offers website development, CRM, ERP, custom software, payment gateway integration, WhatsApp automation and AI tools for businesses in Lucknow and India.",
+      "inLanguage": "en-IN"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-body overflow-x-hidden">
+  <a href="#home" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-white focus:text-brand-800 focus:px-4 focus:py-3 focus:rounded-xl focus:shadow-lg">Skip to main content</a>
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/85 backdrop-blur-xl border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="h-11 w-11 rounded-2xl bg-gradient-to-br from-brand-600 to-cyan-500 text-white grid place-items-center font-black shadow-lg shadow-brand-600/20 group-hover:scale-105 transition-transform">Y</div>
+        <div>
+          <p class="font-display font-extrabold text-xl leading-5 text-navy-900">YMAR Infotech</p>
+          <p class="text-xs text-brand-700 font-semibold">MSME Registered Startup</p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="#services" class="hover:text-brand-700 transition-colors">Services</a>
+        <a href="#solutions" class="hover:text-brand-700 transition-colors">Solutions</a>
+        <a href="#process" class="hover:text-brand-700 transition-colors">Process</a>
+        <a href="#why" class="hover:text-brand-700 transition-colors">Why Us</a>
+        <a href="#contact" class="hover:text-brand-700 transition-colors">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="tel:+918299455344" class="px-5 py-3 rounded-full border border-slate-200 text-sm font-bold hover:border-brand-500 hover:text-brand-700 transition-all">Call Now</a>
+        <a href="https://wa.me/918299455344?text=Hello%20YMAR%20Infotech%2C%20I%20need%20a%20software%20solution." target="_blank" class="px-5 py-3 rounded-full bg-brand-700 text-white text-sm font-bold shadow-lg shadow-brand-700/20 hover:bg-brand-800 transition-all">Get Free Consultation</a>
+      </div>
+
+      <button id="menuBtn" class="lg:hidden h-11 w-11 rounded-xl border border-slate-200 bg-white grid place-items-center" aria-label="Open Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <aside id="mobileMenu" class="mobile-menu fixed top-0 right-0 bottom-0 w-[86%] max-w-sm bg-white z-[60] shadow-2xl p-6 lg:hidden">
+    <div class="flex items-center justify-between mb-10">
+      <div>
+        <p class="font-display font-extrabold text-xl text-navy-900">YMAR Infotech</p>
+        <p class="text-xs text-brand-700 font-semibold">Startup IT Company</p>
+      </div>
+      <button id="closeMenu" class="h-10 w-10 rounded-xl bg-slate-100 grid place-items-center" aria-label="Close Menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="space-y-3 text-lg font-bold text-slate-800">
+      <a class="mobile-link block p-4 rounded-2xl bg-slate-50" href="#services">Services</a>
+      <a class="mobile-link block p-4 rounded-2xl bg-slate-50" href="#solutions">Solutions</a>
+      <a class="mobile-link block p-4 rounded-2xl bg-slate-50" href="#process">Process</a>
+      <a class="mobile-link block p-4 rounded-2xl bg-slate-50" href="#why">Why Us</a>
+      <a class="mobile-link block p-4 rounded-2xl bg-slate-50" href="#contact">Contact</a>
+    </nav>
+    <div class="mt-8 grid gap-3">
+      <a href="https://wa.me/918299455344?text=Hello%20YMAR%20Infotech%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" class="text-center px-5 py-4 rounded-2xl bg-brand-700 text-white font-bold">WhatsApp Consultation</a>
+      <a href="tel:+918299455344" class="text-center px-5 py-4 rounded-2xl border border-slate-200 font-bold">Call +91 8299455344</a>
+    </div>
+  </aside>
+  <div id="menuOverlay" class="hidden fixed inset-0 bg-navy-900/50 z-[55] lg:hidden"></div>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="gradient-bg pt-28 sm:pt-32 lg:pt-40 pb-16 lg:pb-24 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/80 border border-brand-100 shadow-sm mb-6">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-500 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brand-600"></span>
+            </span>
+            <span class="text-sm font-bold text-brand-800">MSME Registered Startup IT Company</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-[38px] leading-[46px] sm:text-5xl sm:leading-[60px] lg:text-[64px] lg:leading-[74px] tracking-tight text-navy-900">
+            YMAR Infotech: IT Company in Lucknow for <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-700 to-cyan-600">Websites, CRM, ERP & Automation</span>
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg lg:text-xl leading-8 text-slate-600 max-w-2xl">
+            YMAR Infotech builds SEO-friendly websites, custom software, CRM, ERP, admin panels, automation tools, payment gateway integrations, WhatsApp/SMS systems, and business-ready digital platforms for startups, shops, institutes and growing companies in Lucknow and across India.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-brand-700 text-white font-extrabold shadow-lg shadow-brand-700/20 hover:bg-brand-800 transition-all active:scale-95">
+              Start Your Project
+              <span class="material-symbols-outlined text-lg">arrow_forward</span>
+            </a>
+            <a href="#solutions" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white text-brand-800 border border-brand-100 font-extrabold hover:border-brand-500 transition-all active:scale-95">
+              View Solutions
+              <span class="material-symbols-outlined text-lg">visibility</span>
+            </a>
+          </div>
+
+          <div class="mt-9 grid grid-cols-3 gap-3 max-w-xl">
+            <div class="glass rounded-2xl p-4 text-center">
+              <p class="font-display text-2xl font-extrabold text-navy-900">10+</p>
+              <p class="text-xs font-semibold text-slate-500">Solution Types</p>
+            </div>
+            <div class="glass rounded-2xl p-4 text-center">
+              <p class="font-display text-2xl font-extrabold text-navy-900">24/7</p>
+              <p class="text-xs font-semibold text-slate-500">Digital Support</p>
+            </div>
+            <div class="glass rounded-2xl p-4 text-center">
+              <p class="font-display text-2xl font-extrabold text-navy-900">100%</p>
+              <p class="text-xs font-semibold text-slate-500">Custom Work</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal lg:justify-self-end relative">
+          <div class="absolute -top-10 -right-8 h-40 w-40 rounded-full bg-cyan-300/30 blur-3xl"></div>
+          <div class="absolute -bottom-8 -left-8 h-48 w-48 rounded-full bg-brand-300/40 blur-3xl"></div>
+
+          <div class="relative glass rounded-[2.2rem] p-3 sm:p-5 shadow-soft float-animation">
+            <div class="relative bg-navy-900 rounded-[1.8rem] overflow-hidden text-white shadow-2xl hero-card-shine grid-glow">
+              <div class="flex items-center justify-between px-5 py-4 border-b border-white/10 bg-white/5">
+                <div class="flex gap-2">
+                  <span class="h-3 w-3 rounded-full bg-red-400"></span>
+                  <span class="h-3 w-3 rounded-full bg-yellow-400"></span>
+                  <span class="h-3 w-3 rounded-full bg-green-400"></span>
+                </div>
+                <p class="text-xs text-slate-300 font-semibold">YMAR Startup Command Center</p>
+              </div>
+
+              <div class="p-5 sm:p-6 space-y-5 relative z-10">
+                <div class="flex items-start justify-between gap-4 rounded-3xl bg-white/10 border border-white/10 p-5">
+                  <div>
+                    <p class="text-xs uppercase tracking-[0.22em] text-brand-300 font-extrabold">Digital Growth Stack</p>
+                    <h3 class="font-display text-2xl sm:text-3xl font-extrabold mt-2">Web • CRM • ERP • Automation</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-6">A clean startup dashboard preview for managing projects, integrations, support, and launches.</p>
+                  </div>
+                  <div class="hidden sm:grid h-14 w-14 rounded-2xl bg-brand-400/20 text-brand-300 place-items-center">
+                    <span class="material-symbols-outlined text-3xl">rocket_launch</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                  <div class="rounded-3xl bg-white/10 border border-white/10 p-4 hover:bg-white/[0.13] transition-colors">
+                    <div class="h-10 w-10 rounded-2xl bg-cyan-400/20 text-cyan-300 grid place-items-center mb-4">
+                      <span class="material-symbols-outlined">folder_managed</span>
+                    </div>
+                    <p class="text-xs text-slate-300">Project Pipeline</p>
+                    <p class="font-display text-3xl font-extrabold mt-1">12</p>
+                    <p class="text-xs text-cyan-300 mt-2">Active Modules</p>
+                  </div>
+                  <div class="rounded-3xl bg-brand-500 text-navy-900 p-4 shadow-lg shadow-brand-500/20">
+                    <div class="h-10 w-10 rounded-2xl bg-white/25 grid place-items-center mb-4">
+                      <span class="material-symbols-outlined">task_alt</span>
+                    </div>
+                    <p class="text-xs font-extrabold">Startup Status</p>
+                    <p class="font-display text-2xl font-extrabold mt-2">Build Ready</p>
+                    <p class="text-xs font-bold mt-2">MSME Registered</p>
+                  </div>
+                </div>
+
+                <div class="rounded-3xl bg-white/10 border border-white/10 p-4">
+                  <div class="flex justify-between text-sm font-bold mb-3">
+                    <span>Product Build Progress</span>
+                    <span class="text-brand-300">On Track</span>
+                  </div>
+                  <div class="space-y-3">
+                    <div>
+                      <div class="flex justify-between text-xs text-slate-300 mb-1"><span>UI/UX Design</span><span>92%</span></div>
+                      <div class="h-2.5 rounded-full bg-white/10 overflow-hidden"><div class="h-full w-[92%] bg-gradient-to-r from-brand-400 to-cyan-400 rounded-full"></div></div>
+                    </div>
+                    <div>
+                      <div class="flex justify-between text-xs text-slate-300 mb-1"><span>Backend API</span><span>78%</span></div>
+                      <div class="h-2.5 rounded-full bg-white/10 overflow-hidden"><div class="h-full w-[78%] bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full"></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-3 text-center">
+                  <div class="rounded-2xl bg-white/10 border border-white/10 p-3">
+                    <span class="material-symbols-outlined text-brand-300">language</span>
+                    <p class="text-[11px] mt-1 text-slate-300">Web Apps</p>
+                  </div>
+                  <div class="rounded-2xl bg-white/10 border border-white/10 p-3">
+                    <span class="material-symbols-outlined text-brand-300">forum</span>
+                    <p class="text-[11px] mt-1 text-slate-300">WhatsApp</p>
+                  </div>
+                  <div class="rounded-2xl bg-white/10 border border-white/10 p-3">
+                    <span class="material-symbols-outlined text-brand-300">analytics</span>
+                    <p class="text-[11px] mt-1 text-slate-300">Reports</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hidden sm:block absolute -right-4 top-1/3 orbit-dot">
+            <div class="h-4 w-4 rounded-full bg-brand-400 shadow-lg shadow-brand-400/60"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="py-8 bg-white border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+        <div class="reveal p-4 rounded-2xl bg-slate-50"><p class="font-bold text-navy-900">MSME Registered</p><p class="text-sm text-slate-500 mt-1">Startup Identity</p></div>
+        <div class="reveal p-4 rounded-2xl bg-slate-50"><p class="font-bold text-navy-900">Custom Software</p><p class="text-sm text-slate-500 mt-1">Business Focused</p></div>
+        <div class="reveal p-4 rounded-2xl bg-slate-50"><p class="font-bold text-navy-900">Secure Code</p><p class="text-sm text-slate-500 mt-1">Scalable Systems</p></div>
+        <div class="reveal p-4 rounded-2xl bg-slate-50"><p class="font-bold text-navy-900">Growth Ready</p><p class="text-sm text-slate-500 mt-1">Startup Friendly</p></div>
+      </div>
+    </section>
+
+
+    <!-- Local SEO Content -->
+    <section id="it-company-lucknow" class="py-12 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 grid lg:grid-cols-[0.85fr_1.15fr] gap-8 items-center">
+        <div class="reveal">
+          <p class="text-brand-700 font-extrabold uppercase tracking-widest text-sm">IT Services in Lucknow</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-3">Software, website and automation solutions for local and online businesses.</h2>
+        </div>
+        <div class="reveal text-slate-600 text-lg leading-8">
+          <p>YMAR Infotech is a Lucknow based IT startup serving clients across India. We help businesses build fast websites, custom web applications, CRM systems, ERP modules, payment integrations, WhatsApp automation, SMS workflows, dashboards, reporting systems and AI-enabled business tools.</p>
+          <p class="mt-4">Popular requirements we handle include business websites, company profile websites, lead management CRM, clinic management software, employee tracking software, e-commerce platforms, booking systems, admin panels and API integrations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16 lg:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="max-w-3xl reveal">
+          <p class="text-brand-700 font-extrabold uppercase tracking-widest text-sm">Our Services</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl mt-3 text-navy-900">Complete technology services for startups, shops, institutes, and enterprises.</h2>
+          <p class="mt-5 text-slate-600 text-lg leading-8">From idea to launch, we design, develop, deploy, and support software that helps businesses save time, automate work, and grow faster.</p>
+        </div>
+
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="service-card reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <div class="service-icon h-14 w-14 rounded-2xl bg-brand-100 text-brand-700 grid place-items-center mb-6"><span class="material-symbols-outlined">language</span></div>
+            <h3 class="font-display font-extrabold text-xl text-navy-900">Website Development</h3>
+            <p class="mt-3 text-slate-600 leading-7">Responsive business websites, landing pages, company profiles, portfolios, and SEO-ready web pages.</p>
+          </article>
+
+          <article class="service-card reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <div class="service-icon h-14 w-14 rounded-2xl bg-cyan-100 text-cyan-700 grid place-items-center mb-6"><span class="material-symbols-outlined">developer_mode</span></div>
+            <h3 class="font-display font-extrabold text-xl text-navy-900">Custom Software</h3>
+            <p class="mt-3 text-slate-600 leading-7">Business web apps, admin panels, dashboards, reporting systems, and workflow automation tools.</p>
+          </article>
+
+          <article class="service-card reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <div class="service-icon h-14 w-14 rounded-2xl bg-emerald-100 text-emerald-700 grid place-items-center mb-6"><span class="material-symbols-outlined">admin_panel_settings</span></div>
+            <h3 class="font-display font-extrabold text-xl text-navy-900">CRM & ERP Systems</h3>
+            <p class="mt-3 text-slate-600 leading-7">Lead management, sales tracking, customer records, inventory, accounting, and ERP modules.</p>
+          </article>
+
+          <article class="service-card reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <div class="service-icon h-14 w-14 rounded-2xl bg-amber-100 text-amber-700 grid place-items-center mb-6"><span class="material-symbols-outlined">payments</span></div>
+            <h3 class="font-display font-extrabold text-xl text-navy-900">Payment & Integration</h3>
+            <p class="mt-3 text-slate-600 leading-7">Razorpay, PhonePe, Stripe, Cashfree, CCAvenue and secure online payment flow integration.</p>
+          </article>
+
+          <article class="service-card reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <div class="service-icon h-14 w-14 rounded-2xl bg-green-100 text-green-700 grid place-items-center mb-6"><span class="material-symbols-outlined">forum</span></div>
+            <h3 class="font-display font-extrabold text-xl text-navy-900">WhatsApp & SMS Automation</h3>
+            <p class="mt-3 text-slate-600 leading-7">Customer notifications, OTP, lead alerts, order updates, reminders, and campaign automation.</p>
+          </article>
+
+          <article class="service-card reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <div class="service-icon h-14 w-14 rounded-2xl bg-violet-100 text-violet-700 grid place-items-center mb-6"><span class="material-symbols-outlined">smart_toy</span></div>
+            <h3 class="font-display font-extrabold text-xl text-navy-900">AI & Automation</h3>
+            <p class="mt-3 text-slate-600 leading-7">AI dashboards, lead automation, chatbot workflows, document processing, and smart business tools.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions -->
+    <section id="solutions" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <p class="text-brand-700 font-extrabold uppercase tracking-widest text-sm">Ready Solutions</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl mt-3 text-navy-900">Products and platforms we can build for your business.</h2>
+          <p class="mt-5 text-slate-600 text-lg leading-8">Choose a ready idea or request a fully custom solution based on your business requirement.</p>
+        </div>
+
+        <div class="mt-12 grid lg:grid-cols-2 gap-7">
+          <article class="reveal rounded-[2rem] overflow-hidden border border-slate-100 shadow-card bg-slate-50">
+            <div class="p-6 sm:p-8 bg-gradient-to-br from-brand-700 to-cyan-600 text-white">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="inline-flex px-3 py-1 rounded-full bg-white/20 text-xs font-bold">Healthcare SaaS</span>
+                  <h3 class="font-display font-extrabold text-2xl mt-4">AI Powered Clinic Management Software</h3>
+                  <p class="mt-3 text-white/80 leading-7">Appointment, patient records, billing, prescription, inventory, staff, analytics, and AI-assisted management dashboard.</p>
+                </div>
+                <span class="material-symbols-outlined text-5xl text-white/80">local_hospital</span>
+              </div>
+            </div>
+            <div class="p-6 sm:p-8">
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+                <span class="text-xs font-bold text-brand-800 bg-brand-100 px-3 py-2 rounded-full text-center">Appointments</span>
+                <span class="text-xs font-bold text-brand-800 bg-brand-100 px-3 py-2 rounded-full text-center">Billing</span>
+                <span class="text-xs font-bold text-brand-800 bg-brand-100 px-3 py-2 rounded-full text-center">Reports</span>
+                <span class="text-xs font-bold text-brand-800 bg-brand-100 px-3 py-2 rounded-full text-center">AI Tools</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-2 font-extrabold text-brand-700 hover:text-brand-900">Request Demo <span class="material-symbols-outlined text-lg">arrow_forward</span></a>
+            </div>
+          </article>
+
+          <article class="reveal rounded-[2rem] overflow-hidden border border-slate-100 shadow-card bg-slate-50">
+            <div class="p-6 sm:p-8 bg-navy-900 text-white">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <span class="inline-flex px-3 py-1 rounded-full bg-white/15 text-xs font-bold">Business Automation</span>
+                  <h3 class="font-display font-extrabold text-2xl mt-4">Employee Tracking Software</h3>
+                  <p class="mt-3 text-white/75 leading-7">Windows tracking application with admin panel, attendance, activity reports, team monitoring, and productivity insights.</p>
+                </div>
+                <span class="material-symbols-outlined text-5xl text-brand-300">badge</span>
+              </div>
+            </div>
+            <div class="p-6 sm:p-8">
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+                <span class="text-xs font-bold text-slate-700 bg-white px-3 py-2 rounded-full text-center">C#.NET</span>
+                <span class="text-xs font-bold text-slate-700 bg-white px-3 py-2 rounded-full text-center">React</span>
+                <span class="text-xs font-bold text-slate-700 bg-white px-3 py-2 rounded-full text-center">Node.js</span>
+                <span class="text-xs font-bold text-slate-700 bg-white px-3 py-2 rounded-full text-center">PostgreSQL</span>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-2 font-extrabold text-brand-700 hover:text-brand-900">Discuss Project <span class="material-symbols-outlined text-lg">arrow_forward</span></a>
+            </div>
+          </article>
+
+          <article class="reveal hover-lift rounded-[2rem] p-7 sm:p-8 border border-slate-100 shadow-card bg-white">
+            <div class="h-14 w-14 rounded-2xl bg-cyan-100 text-cyan-700 grid place-items-center mb-5"><span class="material-symbols-outlined">leaderboard</span></div>
+            <h3 class="font-display font-extrabold text-2xl text-navy-900">Lead Management CRM</h3>
+            <p class="mt-3 text-slate-600 leading-7">Capture leads, assign to team, follow-up reminders, WhatsApp updates, pipeline tracking, and sales reports.</p>
+          </article>
+
+          <article class="reveal hover-lift rounded-[2rem] p-7 sm:p-8 border border-slate-100 shadow-card bg-white">
+            <div class="h-14 w-14 rounded-2xl bg-amber-100 text-amber-700 grid place-items-center mb-5"><span class="material-symbols-outlined">shopping_cart</span></div>
+            <h3 class="font-display font-extrabold text-2xl text-navy-900">E-commerce & Booking Platforms</h3>
+            <p class="mt-3 text-slate-600 leading-7">Online store, service booking, temple darshan booking, donation, ticketing, product listing, payment, and admin control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="py-16 lg:py-20 bg-navy-900 text-white overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 grid lg:grid-cols-[0.9fr_1.1fr] gap-10 items-center">
+        <div class="reveal">
+          <p class="text-brand-300 font-extrabold uppercase tracking-widest text-sm">Technology Stack</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-3">Modern, scalable, and business-ready technologies.</h2>
+          <p class="mt-5 text-slate-300 leading-8">We select technology based on performance, security, budget, timeline, and future growth of your business.</p>
+        </div>
+        <div class="reveal flex flex-wrap gap-3">
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">ASP.NET Core MVC</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">C#</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">React.js</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">Node.js</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">SQL Server</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">PostgreSQL</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">REST API</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">Bootstrap</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">Tailwind CSS</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">Razorpay</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">WhatsApp API</span>
+          <span class="px-4 py-3 rounded-2xl bg-white/10 border border-white/10 font-bold">Cloud Deployment</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="py-16 lg:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <p class="text-brand-700 font-extrabold uppercase tracking-widest text-sm">Our Process</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl mt-3 text-navy-900">Clear workflow from requirement to deployment.</h2>
+        </div>
+
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <span class="h-12 w-12 rounded-2xl bg-brand-700 text-white grid place-items-center font-black">1</span>
+            <h3 class="font-display font-extrabold text-xl mt-5">Discussion</h3>
+            <p class="mt-3 text-slate-600 leading-7">We understand your business, users, workflow, problems, and goals.</p>
+          </div>
+          <div class="reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <span class="h-12 w-12 rounded-2xl bg-brand-700 text-white grid place-items-center font-black">2</span>
+            <h3 class="font-display font-extrabold text-xl mt-5">Planning</h3>
+            <p class="mt-3 text-slate-600 leading-7">We prepare features, UI flow, database plan, timeline, and budget.</p>
+          </div>
+          <div class="reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <span class="h-12 w-12 rounded-2xl bg-brand-700 text-white grid place-items-center font-black">3</span>
+            <h3 class="font-display font-extrabold text-xl mt-5">Development</h3>
+            <p class="mt-3 text-slate-600 leading-7">We build frontend, backend, APIs, database, integrations, and reports.</p>
+          </div>
+          <div class="reveal hover-lift bg-white rounded-3xl p-7 shadow-card border border-slate-100">
+            <span class="h-12 w-12 rounded-2xl bg-brand-700 text-white grid place-items-center font-black">4</span>
+            <h3 class="font-display font-extrabold text-xl mt-5">Launch</h3>
+            <p class="mt-3 text-slate-600 leading-7">Testing, deployment, training, support, and future improvements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section id="why" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <p class="text-brand-700 font-extrabold uppercase tracking-widest text-sm">Why YMAR Infotech</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl mt-3 text-navy-900">We focus on software that actually helps your business run better.</h2>
+          <p class="mt-5 text-slate-600 text-lg leading-8">As a startup IT company, our goal is to provide practical, affordable, scalable and maintainable solutions for small businesses, startups, institutions, service providers, and growing brands.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div class="reveal hover-lift rounded-3xl p-6 bg-slate-50 border border-slate-100">
+            <span class="material-symbols-outlined text-brand-700 text-4xl">verified</span>
+            <h3 class="font-bold text-lg mt-4">MSME Registered</h3>
+            <p class="mt-2 text-slate-600">Registered startup identity with MSME recognition and practical business-focused delivery.</p>
+          </div>
+          <div class="reveal hover-lift rounded-3xl p-6 bg-slate-50 border border-slate-100">
+            <span class="material-symbols-outlined text-brand-700 text-4xl">support_agent</span>
+            <h3 class="font-bold text-lg mt-4">Reliable Support</h3>
+            <p class="mt-2 text-slate-600">Post-launch maintenance and improvement support.</p>
+          </div>
+          <div class="reveal hover-lift rounded-3xl p-6 bg-slate-50 border border-slate-100">
+            <span class="material-symbols-outlined text-brand-700 text-4xl">security</span>
+            <h3 class="font-bold text-lg mt-4">Secure Development</h3>
+            <p class="mt-2 text-slate-600">Clean code, validation, secure payment and API practices.</p>
+          </div>
+          <div class="reveal hover-lift rounded-3xl p-6 bg-slate-50 border border-slate-100">
+            <span class="material-symbols-outlined text-brand-700 text-4xl">speed</span>
+            <h3 class="font-bold text-lg mt-4">Fast Delivery</h3>
+            <p class="mt-2 text-slate-600">Milestone-based development with transparent updates.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / Contact -->
+    <section id="contact" class="py-16 lg:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="rounded-[2rem] bg-gradient-to-br from-navy-900 via-navy-800 to-brand-900 overflow-hidden shadow-2xl">
+          <div class="grid lg:grid-cols-2 gap-0">
+            <div class="p-7 sm:p-10 lg:p-14 text-white reveal">
+              <p class="text-brand-300 font-extrabold uppercase tracking-widest text-sm">Contact Us</p>
+              <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl mt-4">Have a software idea? Let’s build it together.</h2>
+              <p class="mt-5 text-slate-300 text-lg leading-8">Share your requirement and we will help you plan the right website, CRM, ERP, automation, or custom software solution.</p>
+
+              <div class="mt-8 space-y-5">
+                <a href="tel:+918299455344" class="flex items-center gap-4 text-white/90 hover:text-brand-300 transition-colors">
+                  <span class="h-11 w-11 rounded-2xl bg-white/10 grid place-items-center material-symbols-outlined">call</span>
+                  <span class="font-bold">+91 8299455344</span>
+                </a>
+                <a href="mailto:erabhisheksharma02@gmail.com" class="flex items-center gap-4 text-white/90 hover:text-brand-300 transition-colors">
+                  <span class="h-11 w-11 rounded-2xl bg-white/10 grid place-items-center material-symbols-outlined">mail</span>
+                  <span class="font-bold">erabhisheksharma02@gmail.com</span>
+                </a>
+                <div class="flex items-center gap-4 text-white/90">
+                  <span class="h-11 w-11 rounded-2xl bg-white/10 grid place-items-center material-symbols-outlined">location_on</span>
+                  <span class="font-bold">Lucknow, Uttar Pradesh, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-5 sm:p-8 lg:p-10 reveal">
+              <form id="contactForm" class="bg-white rounded-[1.5rem] p-6 sm:p-8 shadow-card space-y-5">
+                <div>
+                  <label class="text-sm font-bold text-slate-700">Your Name</label>
+                  <input id="name" type="text" placeholder="Enter your name" class="mt-2 w-full rounded-2xl border border-slate-200 px-4 py-4 outline-none focus:border-brand-600 focus:ring-4 focus:ring-brand-100" />
+                </div>
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label class="text-sm font-bold text-slate-700">Phone</label>
+                    <input id="phone" type="tel" placeholder="Mobile number" class="mt-2 w-full rounded-2xl border border-slate-200 px-4 py-4 outline-none focus:border-brand-600 focus:ring-4 focus:ring-brand-100" />
+                  </div>
+                  <div>
+                    <label class="text-sm font-bold text-slate-700">Service</label>
+                    <select id="service" class="mt-2 w-full rounded-2xl border border-slate-200 px-4 py-4 outline-none focus:border-brand-600 focus:ring-4 focus:ring-brand-100">
+                      <option>Website Development</option>
+                      <option>Custom Software</option>
+                      <option>CRM / ERP System</option>
+                      <option>Payment Gateway Integration</option>
+                      <option>WhatsApp / SMS Automation</option>
+                      <option>AI / Automation Solution</option>
+                    </select>
+                  </div>
+                </div>
+                <div>
+                  <label class="text-sm font-bold text-slate-700">Project Requirement</label>
+                  <textarea id="message" rows="4" placeholder="Tell us about your requirement..." class="mt-2 w-full rounded-2xl border border-slate-200 px-4 py-4 outline-none focus:border-brand-600 focus:ring-4 focus:ring-brand-100"></textarea>
+                </div>
+                <button type="submit" class="w-full rounded-2xl bg-brand-700 text-white px-6 py-4 font-extrabold hover:bg-brand-800 transition-all active:scale-[0.98] shadow-lg shadow-brand-700/20">Send Requirement on WhatsApp</button>
+                <p class="text-xs text-slate-500 text-center">This form opens WhatsApp with your message. You can review before sending.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-col md:flex-row gap-6 md:items-center md:justify-between">
+      <div>
+        <p class="font-display font-extrabold text-xl text-navy-900">YMAR Infotech</p>
+        <p class="text-sm text-slate-500 mt-1">MSME Registered Startup IT Company</p>
+      </div>
+      <div class="flex flex-wrap gap-4 text-sm font-semibold text-slate-600">
+        <a href="#services" class="hover:text-brand-700">Services</a>
+        <a href="#solutions" class="hover:text-brand-700">Solutions</a>
+        <a href="#process" class="hover:text-brand-700">Process</a>
+        <a href="#contact" class="hover:text-brand-700">Contact</a>
+      </div>
+      <p class="text-sm text-slate-500">© 2026 YMAR Infotech. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/918299455344?text=Hello%20YMAR%20Infotech%2C%20I%20need%20IT%20services." target="_blank" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 h-14 w-14 rounded-full bg-green-500 text-white grid place-items-center shadow-2xl pulse-ring">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const closeMenu = document.getElementById('closeMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuOverlay = document.getElementById('menuOverlay');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function openMenu() {
+      mobileMenu.classList.add('open');
+      menuOverlay.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('open');
+      menuOverlay.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    menuBtn.addEventListener('click', openMenu);
+    closeMenu.addEventListener('click', closeMobileMenu);
+    menuOverlay.addEventListener('click', closeMobileMenu);
+    mobileLinks.forEach(link => link.addEventListener('click', closeMobileMenu));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.reveal').forEach((el, index) => {
+      el.style.transitionDelay = `${Math.min(index * 45, 260)}ms`;
+      observer.observe(el);
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim() || 'Not provided';
+      const phone = document.getElementById('phone').value.trim() || 'Not provided';
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim() || 'I want to discuss a project.';
+      const text = `Hello YMAR Infotech,%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0ARequirement: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/918299455344?text=${text}`, '_blank');
+    });
+  </script>
+</body>
+</html>

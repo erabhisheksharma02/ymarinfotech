@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "ymarinfotech.vercel.app"
+        }
+      ],
+      "destination": "https://YOUR-DOMAIN.com/$1",
+      "permanent": true
+    }
+  ]
+}
